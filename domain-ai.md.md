@@ -1,28 +1,26 @@
-# Media and communications
+# AI in the business
 
-Editorial briefs and corrections that do not fabricate quotes or sources.
+Use-case, eval, cost, and review gates for AI work. No invented scores and no weakened safety rules.
 
 Install this domain only:
 
 ```bash
-python3 scripts/install.py --tool claude --domain media --dry-run
+python3 scripts/install.py --tool claude --domain ai --dry-run
 ```
 
-12 skills. The example file is the scenario, the sample data, and the outcome.
+10 skills. The example file is the scenario, the sample data, and the outcome.
 
 | Skill | Produces | Example |
 | --- | --- | --- |
-| `correction-note` | correction | [example](../examples/by-skill/media/correction-note.md) |
-| `desk-handoff` | handoff | [example](../examples/by-skill/media/desk-handoff.md) |
-| `editorial-brief` | editorial brief | [example](../examples/by-skill/media/editorial-brief.md) |
-| `editorial-calendar-newsroom` | planning note | [example](../examples/by-skill/media/editorial-calendar-newsroom.md) |
-| `embargo-check` | embargo note | [example](../examples/by-skill/media/embargo-check.md) |
-| `headline-check` | headline check | [example](../examples/by-skill/media/headline-check.md) |
-| `interview-prep-comms` | spokesperson prep | [example](../examples/by-skill/media/interview-prep-comms.md) |
-| `live-blog-update` | live update | [example](../examples/by-skill/media/live-blog-update.md) |
-| `news-assignment` | assignment | [example](../examples/by-skill/media/news-assignment.md) |
-| `news-budget` | budget note | [example](../examples/by-skill/media/news-budget.md) |
-| `right-of-reply` | reply note | [example](../examples/by-skill/media/right-of-reply.md) |
-| `source-log-news` | source log | [example](../examples/by-skill/media/source-log-news.md) |
+| `agent-task-card` | task card | [example](../examples/by-skill/ai/agent-task-card.md) |
+| `ai-cost-note` | cost note | [example](../examples/by-skill/ai/ai-cost-note.md) |
+| `ai-data-note` | data-handling note | [example](../examples/by-skill/ai/ai-data-note.md) |
+| `ai-eval-plan` | eval plan | [example](../examples/by-skill/ai/ai-eval-plan.md) |
+| `ai-incident-note` | incident note | [example](../examples/by-skill/ai/ai-incident-note.md) |
+| `ai-output-check` | output check | [example](../examples/by-skill/ai/ai-output-check.md) |
+| `ai-review-gate` | review gate | [example](../examples/by-skill/ai/ai-review-gate.md) |
+| `ai-use-case` | use-case note | [example](../examples/by-skill/ai/ai-use-case.md) |
+| `ai-vendor-note` | vendor note | [example](../examples/by-skill/ai/ai-vendor-note.md) |
+| `rag-source-note` | source pack note | [example](../examples/by-skill/ai/rag-source-note.md) |
 
 Format for a new skill in this domain: [Format](Format.md).
