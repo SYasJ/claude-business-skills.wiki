@@ -12,7 +12,7 @@ python3 scripts/install.py --tool claude --domain creator --dry-run
 
 | Skill | Produces | Example |
 | --- | --- | --- |
-| `audience-trust-note` | trust note | [example](../examples/by-skill/creator/audience-trust-note.md) |
+| `audience-trust-note` | trust note | [example](examples/by-skill/creator/audience-trust-note.md) |
 | `brand-deal-brief` | deal brief | [example](../examples/by-skill/creator/brand-deal-brief.md) |
 | `content-batch-plan` | batch plan | [example](../examples/by-skill/creator/content-batch-plan.md) |
 | `content-creator-week` | weekly creator plan | [example](../examples/by-skill/creator/content-creator-week.md) |
