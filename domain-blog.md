@@ -12,13 +12,13 @@ python3 scripts/install.py --tool claude --domain blog --dry-run
 
 | Skill | Produces | Example |
 | --- | --- | --- |
-| `blog-assignment` | assignment | [example](../examples/by-skill/blog/blog-assignment.md) |
-| `blog-distribution` | distribution note | [example](../examples/by-skill/blog/blog-distribution.md) |
-| `blog-edit` | edit note | [example](../examples/by-skill/blog/blog-edit.md) |
-| `blog-outline` | outline | [example](../examples/by-skill/blog/blog-outline.md) |
-| `blog-refresh` | update note | [example](../examples/by-skill/blog/blog-refresh.md) |
-| `blog-series` | series plan | [example](../examples/by-skill/blog/blog-series.md) |
-| `blog-source-note` | source note | [example](../examples/by-skill/blog/blog-source-note.md) |
-| `blog-title-pack` | title options | [example](../examples/by-skill/blog/blog-title-pack.md) |
+| `blog-assignment` | assignment | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/blog/blog-assignment.md) |
+| `blog-distribution` | distribution note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/blog/blog-distribution.md) |
+| `blog-edit` | edit note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/blog/blog-edit.md) |
+| `blog-outline` | outline | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/blog/blog-outline.md) |
+| `blog-refresh` | update note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/blog/blog-refresh.md) |
+| `blog-series` | series plan | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/blog/blog-series.md) |
+| `blog-source-note` | source note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/blog/blog-source-note.md) |
+| `blog-title-pack` | title options | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/blog/blog-title-pack.md) |
 
 Format for a new skill in this domain: [Format](Format.md).

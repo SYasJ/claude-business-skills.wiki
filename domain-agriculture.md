@@ -12,9 +12,9 @@ python3 scripts/install.py --tool claude --domain agriculture --dry-run
 
 | Skill | Produces | Example |
 | --- | --- | --- |
-| `farm-cash-week` | weekly farm cash note | [example](../examples/by-skill/agriculture/farm-cash-week.md) |
-| `farm-record-review` | record review | [example](../examples/by-skill/agriculture/farm-record-review.md) |
-| `food-safety-pack` | food-safety pack | [example](../examples/by-skill/agriculture/food-safety-pack.md) |
-| `season-plan` | season plan | [example](../examples/by-skill/agriculture/season-plan.md) |
+| `farm-cash-week` | weekly farm cash note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/agriculture/farm-cash-week.md) |
+| `farm-record-review` | record review | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/agriculture/farm-record-review.md) |
+| `food-safety-pack` | food-safety pack | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/agriculture/food-safety-pack.md) |
+| `season-plan` | season plan | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/agriculture/season-plan.md) |
 
 Format for a new skill in this domain: [Format](Format.md).

@@ -12,9 +12,9 @@ python3 scripts/install.py --tool claude --domain procurement --dry-run
 
 | Skill | Produces | Example |
 | --- | --- | --- |
-| `procurement-award-note` | award note | [example](../examples/by-skill/procurement/procurement-award-note.md) |
-| `savings-tracking` | savings note | [example](../examples/by-skill/procurement/savings-tracking.md) |
-| `sourcing-event-brief` | sourcing brief | [example](../examples/by-skill/procurement/sourcing-event-brief.md) |
-| `vendor-question-log` | question log | [example](../examples/by-skill/procurement/vendor-question-log.md) |
+| `procurement-award-note` | award note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/procurement/procurement-award-note.md) |
+| `savings-tracking` | savings note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/procurement/savings-tracking.md) |
+| `sourcing-event-brief` | sourcing brief | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/procurement/sourcing-event-brief.md) |
+| `vendor-question-log` | question log | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/procurement/vendor-question-log.md) |
 
 Format for a new skill in this domain: [Format](Format.md).

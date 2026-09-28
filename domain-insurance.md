@@ -12,9 +12,9 @@ python3 scripts/install.py --tool claude --domain insurance --dry-run
 
 | Skill | Produces | Example |
 | --- | --- | --- |
-| `broker-renewal-prep` | renewal prep | [example](../examples/by-skill/insurance/broker-renewal-prep.md) |
-| `claim-file-checklist` | claim file checklist | [example](../examples/by-skill/insurance/claim-file-checklist.md) |
-| `coverage-question-brief` | coverage brief | [example](../examples/by-skill/insurance/coverage-question-brief.md) |
-| `loss-run-summary` | loss-run summary | [example](../examples/by-skill/insurance/loss-run-summary.md) |
+| `broker-renewal-prep` | renewal prep | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/insurance/broker-renewal-prep.md) |
+| `claim-file-checklist` | claim file checklist | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/insurance/claim-file-checklist.md) |
+| `coverage-question-brief` | coverage brief | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/insurance/coverage-question-brief.md) |
+| `loss-run-summary` | loss-run summary | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/insurance/loss-run-summary.md) |
 
 Format for a new skill in this domain: [Format](Format.md).

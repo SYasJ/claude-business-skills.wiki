@@ -12,13 +12,13 @@ python3 scripts/install.py --tool claude --domain energy --dry-run
 
 | Skill | Produces | Example |
 | --- | --- | --- |
-| `asset-maintenance-priority` | maintenance priority | [example](../examples/by-skill/energy/asset-maintenance-priority.md) |
-| `curtailment-note` | curtailment note | [example](../examples/by-skill/energy/curtailment-note.md) |
-| `demand-response-offer` | offer note | [example](../examples/by-skill/energy/demand-response-offer.md) |
-| `grid-connection-brief` | connection brief | [example](../examples/by-skill/energy/grid-connection-brief.md) |
-| `isolation-work-plan` | isolation plan review | [example](../examples/by-skill/energy/isolation-work-plan.md) |
-| `outage-communication` | outage message | [example](../examples/by-skill/energy/outage-communication.md) |
-| `tariff-change-note` | tariff note | [example](../examples/by-skill/energy/tariff-change-note.md) |
-| `utility-bill-check` | bill check | [example](../examples/by-skill/energy/utility-bill-check.md) |
+| `asset-maintenance-priority` | maintenance priority | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/energy/asset-maintenance-priority.md) |
+| `curtailment-note` | curtailment note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/energy/curtailment-note.md) |
+| `demand-response-offer` | offer note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/energy/demand-response-offer.md) |
+| `grid-connection-brief` | connection brief | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/energy/grid-connection-brief.md) |
+| `isolation-work-plan` | isolation plan review | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/energy/isolation-work-plan.md) |
+| `outage-communication` | outage message | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/energy/outage-communication.md) |
+| `tariff-change-note` | tariff note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/energy/tariff-change-note.md) |
+| `utility-bill-check` | bill check | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/energy/utility-bill-check.md) |
 
 Format for a new skill in this domain: [Format](Format.md).

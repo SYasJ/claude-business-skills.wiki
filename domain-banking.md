@@ -12,9 +12,9 @@ python3 scripts/install.py --tool claude --domain banking --dry-run
 
 | Skill | Produces | Example |
 | --- | --- | --- |
-| `account-opening-ops` | account-opening checklist | [example](../examples/by-skill/banking/account-opening-ops.md) |
-| `credit-file-checklist` | credit file checklist | [example](../examples/by-skill/banking/credit-file-checklist.md) |
-| `liquidity-ladder` | liquidity ladder | [example](../examples/by-skill/banking/liquidity-ladder.md) |
-| `payment-run-review` | payment run review | [example](../examples/by-skill/banking/payment-run-review.md) |
+| `account-opening-ops` | account-opening checklist | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/banking/account-opening-ops.md) |
+| `credit-file-checklist` | credit file checklist | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/banking/credit-file-checklist.md) |
+| `liquidity-ladder` | liquidity ladder | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/banking/liquidity-ladder.md) |
+| `payment-run-review` | payment run review | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/banking/payment-run-review.md) |
 
 Format for a new skill in this domain: [Format](Format.md).
