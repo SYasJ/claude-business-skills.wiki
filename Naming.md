@@ -20,6 +20,6 @@ examples/by-skill/supply-chain/dock-photo-note.md
 
 Domain ids use the same character rules: `supply-chain`, `oil-gas`, `small-business`.
 
-Check [Domains](Domains.md) before you invent a name. If `dock-exception-note` exists, do not reuse it.
+Check [Domains](Domains) before you invent a name. If `dock-exception-note` exists, do not reuse it.
 
-The writing format is [Format](Format.md).
+The writing format is [Format](Format).

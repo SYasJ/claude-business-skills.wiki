@@ -45,7 +45,7 @@ Decision: do not send the offers. Week 3 closes at 19,600, under the buffer, bef
 
 The 90,000 is a collection, not revenue. The hires are not in the table.
 
-The full file in the repository is [the cash example](../examples/01-cash-forecast.md). The index of all 587 files is [examples/INDEX.md](../examples/INDEX.md).
+The full file in the repository is [the cash example](https://github.com/SYasJ/claude-business-skills/blob/main/examples/by-skill/finance/cash-flow-forecast.md). The index of all 601 files is [examples/INDEX.md](https://github.com/SYasJ/claude-business-skills/blob/main/examples/INDEX.md).
 
 ## What to reject
 

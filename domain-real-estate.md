@@ -12,10 +12,10 @@ python3 scripts/install.py --tool claude --domain real-estate --dry-run
 
 | Skill | Produces | Example |
 | --- | --- | --- |
-| `lease-abstract` | lease abstract | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/real-estate/lease-abstract.md) |
-| `offer-comparison` | offer comparison | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/real-estate/offer-comparison.md) |
-| `property-due-diligence` | due-diligence checklist | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/real-estate/property-due-diligence.md) |
-| `property-listing-brief` | listing brief | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/real-estate/property-listing-brief.md) |
-| `rent-roll-review` | rent-roll review | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/real-estate/rent-roll-review.md) |
+| `lease-abstract` | lease abstract | [example](https://github.com/SYasJ/claude-business-skills/blob/main/examples/by-skill/real-estate/lease-abstract.md) |
+| `offer-comparison` | offer comparison | [example](https://github.com/SYasJ/claude-business-skills/blob/main/examples/by-skill/real-estate/offer-comparison.md) |
+| `property-due-diligence` | due-diligence checklist | [example](https://github.com/SYasJ/claude-business-skills/blob/main/examples/by-skill/real-estate/property-due-diligence.md) |
+| `property-listing-brief` | listing brief | [example](https://github.com/SYasJ/claude-business-skills/blob/main/examples/by-skill/real-estate/property-listing-brief.md) |
+| `rent-roll-review` | rent-roll review | [example](https://github.com/SYasJ/claude-business-skills/blob/main/examples/by-skill/real-estate/rent-roll-review.md) |
 
 Format for a new skill in this domain: [Format](Format).

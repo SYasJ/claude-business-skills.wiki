@@ -27,7 +27,7 @@ If `python3` is not on your PATH, use `py -3 scripts/install.py` with the same f
 | Windsurf | `--tool windsurf --project .` | `.windsurf/skills/` |
 | OpenCode | `--tool opencode --project .` | `.opencode/skills/` |
 
-A domain id is the folder under `plugins/`, such as `finance` or `oil-gas`. An unknown id stops the install. The list is [Domains](Domains.md).
+A domain id is the folder under `plugins/`, such as `finance` or `oil-gas`. An unknown id stops the install. The list is [Domains](Domains).
 
 ## Claude Code marketplace
 
@@ -36,14 +36,14 @@ This path does not use `scripts/install.py`. It installs one domain plugin.
 From a local checkout:
 
 ```text
-/plugin marketplace add /absolute/path/to/claude-practice-skills
+/plugin marketplace add /absolute/path/to/claude-business-skills
 /plugin install finance@yj-skills
 ```
 
-After the repository is on GitHub as `claude-practice-skills`:
+After the repository is on GitHub as `claude-business-skills`:
 
 ```text
-/plugin marketplace add YOUR_GITHUB_USER/claude-practice-skills
+/plugin marketplace add YOUR_GITHUB_USER/claude-business-skills
 /plugin install finance@yj-skills
 ```
 

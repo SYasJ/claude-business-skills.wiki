@@ -26,7 +26,7 @@ No `README.md` inside the skill folder. No network call. Skills are not stored i
 
 `dock-photo-note`
 
-Rules are on [Naming](Naming.md). The folder, the `name` field, and `examples/by-skill/supply-chain/dock-photo-note.md` use that same string.
+Rules are on [Naming](Naming). The folder, the `name` field, and `examples/by-skill/supply-chain/dock-photo-note.md` use that same string.
 
 ## What you write
 
@@ -60,7 +60,7 @@ Field rules:
 
 Do not put `<` or `>` in any field. Those characters break the frontmatter.
 
-The example file still needs a scenario, sample data, and a filled outcome. A one-line `out` is not the example. See [Examples](Examples.md).
+The example file still needs a scenario, sample data, and a filled outcome. A one-line `out` is not the example. See [Examples](Examples).
 
 ## What generate writes
 
