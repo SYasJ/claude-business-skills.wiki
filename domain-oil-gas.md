@@ -21,4 +21,4 @@ python3 scripts/install.py --tool claude --domain oil-gas --dry-run
 | `spill-notice` | notice draft | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/oil-gas/spill-notice.md) |
 | `turnaround-ready` | readiness note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/oil-gas/turnaround-ready.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

@@ -17,4 +17,4 @@ python3 scripts/install.py --tool claude --domain sustainability --dry-run
 | `supplier-sustainability-questionnaire` | questionnaire review | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/sustainability/supplier-sustainability-questionnaire.md) |
 | `sustainability-claim-review` | claim review | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/sustainability/sustainability-claim-review.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

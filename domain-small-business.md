@@ -21,4 +21,4 @@ python3 scripts/install.py --tool claude --domain small-business --dry-run
 | `owner-draw-note` | draw note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/small-business/owner-draw-note.md) |
 | `permit-checklist-local` | permit checklist | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/small-business/permit-checklist-local.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

@@ -29,4 +29,4 @@ python3 scripts/install.py --tool claude --domain security --dry-run
 | `vendor-security-review` | vendor security review | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/security/vendor-security-review.md) |
 | `vulnerability-triage` | vulnerability triage | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/security/vulnerability-triage.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

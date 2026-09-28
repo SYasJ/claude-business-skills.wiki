@@ -37,4 +37,4 @@ python3 scripts/install.py --tool claude --domain marketing --dry-run
 | `social-content-system` | social system | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/marketing/social-content-system.md) |
 | `webinar-run-of-show` | webinar run of show | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/marketing/webinar-run-of-show.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

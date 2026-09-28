@@ -26,4 +26,4 @@ python3 scripts/install.py --tool claude --domain design --dry-run
 | `visual-hierarchy-review` | hierarchy review | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/design/visual-hierarchy-review.md) |
 | `wireframe-spec` | wireframe specification | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/design/wireframe-spec.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

@@ -27,4 +27,4 @@ python3 scripts/install.py --tool claude --domain entrepreneurship --dry-run
 | `runway-choice` | runway note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/entrepreneurship/runway-choice.md) |
 | `startup-story` | story note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/entrepreneurship/startup-story.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

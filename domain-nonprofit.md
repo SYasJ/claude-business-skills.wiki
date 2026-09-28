@@ -17,4 +17,4 @@ python3 scripts/install.py --tool claude --domain nonprofit --dry-run
 | `program-logic` | logic model | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/nonprofit/program-logic.md) |
 | `volunteer-role` | volunteer role brief | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/nonprofit/volunteer-role.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

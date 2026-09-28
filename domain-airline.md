@@ -21,4 +21,4 @@ python3 scripts/install.py --tool claude --domain airline --dry-run
 | `station-open-check` | open check | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/airline/station-open-check.md) |
 | `station-turn-note` | turn note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/airline/station-turn-note.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

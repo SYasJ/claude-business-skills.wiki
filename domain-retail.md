@@ -17,4 +17,4 @@ python3 scripts/install.py --tool claude --domain retail --dry-run
 | `returns-desk-script` | returns script | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/retail/returns-desk-script.md) |
 | `store-opening-checklist` | opening checklist | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/retail/store-opening-checklist.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

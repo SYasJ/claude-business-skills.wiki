@@ -17,4 +17,4 @@ python3 scripts/install.py --tool claude --domain consulting --dry-run
 | `interview-synthesis-client` | interview synthesis | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/consulting/interview-synthesis-client.md) |
 | `workshop-decision-record` | workshop decision record | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/consulting/workshop-decision-record.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

@@ -36,4 +36,4 @@ python3 scripts/install.py --tool claude --domain people --dry-run
 | `total-rewards-brief` | total rewards brief | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/people/total-rewards-brief.md) |
 | `workforce-plan` | workforce plan | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/people/workforce-plan.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

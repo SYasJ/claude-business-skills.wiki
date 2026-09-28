@@ -27,4 +27,4 @@ python3 scripts/install.py --tool claude --domain customer --dry-run
 | `ticket-quality-review` | ticket quality review | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/customer/ticket-quality-review.md) |
 | `voice-of-customer` | voice-of-customer brief | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/customer/voice-of-customer.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

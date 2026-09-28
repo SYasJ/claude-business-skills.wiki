@@ -27,4 +27,4 @@ python3 scripts/install.py --tool claude --domain delivery --dry-run
 | `status-report` | status report | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/delivery/status-report.md) |
 | `steering-committee-pack` | steering pack | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/delivery/steering-committee-pack.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

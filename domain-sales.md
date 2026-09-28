@@ -33,4 +33,4 @@ python3 scripts/install.py --tool claude --domain sales --dry-run
 | `territory-plan` | territory plan | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/sales/territory-plan.md) |
 | `win-loss-review` | win-loss review | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/sales/win-loss-review.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

@@ -29,4 +29,4 @@ python3 scripts/install.py --tool claude --domain operations --dry-run
 | `sop-writer` | standard operating procedure | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/operations/sop-writer.md) |
 | `vendor-ops-review` | vendor operations review | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/operations/vendor-ops-review.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

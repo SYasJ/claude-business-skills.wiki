@@ -27,4 +27,4 @@ python3 scripts/install.py --tool claude --domain manufacturing --dry-run
 | `traceability-lot` | trace exercise | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/manufacturing/traceability-lot.md) |
 | `work-instruction` | work instruction | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/manufacturing/work-instruction.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

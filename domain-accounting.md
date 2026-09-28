@@ -30,4 +30,4 @@ python3 scripts/install.py --tool claude --domain accounting --dry-run
 | `payroll-accounting-review` | payroll accounting review | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/accounting/payroll-accounting-review.md) |
 | `tax-calendar` | internal tax calendar | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/accounting/tax-calendar.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

@@ -30,4 +30,4 @@ python3 scripts/install.py --tool claude --domain supply-chain --dry-run
 | `supplier-risk-note` | risk note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/supply-chain/supplier-risk-note.md) |
 | `supplier-scorecard` | supplier scorecard | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/supply-chain/supplier-scorecard.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

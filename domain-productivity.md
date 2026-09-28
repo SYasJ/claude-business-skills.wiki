@@ -21,4 +21,4 @@ python3 scripts/install.py --tool claude --domain productivity --dry-run
 | `weekly-review` | weekly review | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/productivity/weekly-review.md) |
 | `writing-brief` | writing brief | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/productivity/writing-brief.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

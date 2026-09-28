@@ -20,4 +20,4 @@ python3 scripts/install.py --tool claude --domain construction --dry-run
 | `schedule-look-ahead` | look-ahead | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/construction/schedule-look-ahead.md) |
 | `site-daily-report` | daily report | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/construction/site-daily-report.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

@@ -30,4 +30,4 @@ python3 scripts/install.py --tool claude --domain research --dry-run
 | `source-search-log` | search log | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/research/source-search-log.md) |
 | `survey-instrument` | survey draft | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/research/survey-instrument.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

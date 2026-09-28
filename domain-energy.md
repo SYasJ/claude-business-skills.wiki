@@ -21,4 +21,4 @@ python3 scripts/install.py --tool claude --domain energy --dry-run
 | `tariff-change-note` | tariff note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/energy/tariff-change-note.md) |
 | `utility-bill-check` | bill check | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/energy/utility-bill-check.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

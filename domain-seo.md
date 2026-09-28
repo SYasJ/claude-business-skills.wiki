@@ -21,4 +21,4 @@ python3 scripts/install.py --tool claude --domain seo --dry-run
 | `serp-gap` | gap note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/seo/serp-gap.md) |
 | `technical-seo-note` | technical note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/seo/technical-seo-note.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

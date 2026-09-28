@@ -21,4 +21,4 @@ python3 scripts/install.py --tool claude --domain blog --dry-run
 | `blog-source-note` | source note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/blog/blog-source-note.md) |
 | `blog-title-pack` | title options | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/blog/blog-title-pack.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

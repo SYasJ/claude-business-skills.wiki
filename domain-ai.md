@@ -23,4 +23,4 @@ python3 scripts/install.py --tool claude --domain ai --dry-run
 | `ai-vendor-note` | vendor note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/ai/ai-vendor-note.md) |
 | `rag-source-note` | source pack note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/ai/rag-source-note.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

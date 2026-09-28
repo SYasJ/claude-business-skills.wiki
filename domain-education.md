@@ -25,4 +25,4 @@ python3 scripts/install.py --tool claude --domain education --dry-run
 | `training-needs-analysis` | training needs note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/education/training-needs-analysis.md) |
 | `workshop-facilitation` | workshop plan | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/education/workshop-facilitation.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

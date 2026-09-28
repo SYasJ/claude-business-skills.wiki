@@ -17,4 +17,4 @@ python3 scripts/install.py --tool claude --domain procurement --dry-run
 | `sourcing-event-brief` | sourcing brief | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/procurement/sourcing-event-brief.md) |
 | `vendor-question-log` | question log | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/procurement/vendor-question-log.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

@@ -31,4 +31,4 @@ python3 scripts/install.py --tool claude --domain legal --dry-run
 | `vendor-contract-playbook` | vendor contract playbook | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/legal/vendor-contract-playbook.md) |
 | `whistleblower-intake` | whistleblower intake note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/legal/whistleblower-intake.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

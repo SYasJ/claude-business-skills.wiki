@@ -33,4 +33,4 @@ python3 scripts/install.py --tool claude --domain product --dry-run
 | `usability-test-plan` | usability test plan | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/product/usability-test-plan.md) |
 | `user-story-map` | story map | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/product/user-story-map.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

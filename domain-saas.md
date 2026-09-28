@@ -21,4 +21,4 @@ python3 scripts/install.py --tool claude --domain saas --dry-run
 | `security-answer-sheet` | answer sheet | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/saas/security-answer-sheet.md) |
 | `trial-to-paid` | conversion note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/saas/trial-to-paid.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

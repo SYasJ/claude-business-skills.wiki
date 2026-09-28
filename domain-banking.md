@@ -17,4 +17,4 @@ python3 scripts/install.py --tool claude --domain banking --dry-run
 | `liquidity-ladder` | liquidity ladder | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/banking/liquidity-ladder.md) |
 | `payment-run-review` | payment run review | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/banking/payment-run-review.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

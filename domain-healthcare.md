@@ -25,4 +25,4 @@ python3 scripts/install.py --tool claude --domain healthcare --dry-run
 | `staff-credentialing` | credentialing checklist | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/healthcare/staff-credentialing.md) |
 | `telehealth-visit-ops` | telehealth operations checklist | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/healthcare/telehealth-visit-ops.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

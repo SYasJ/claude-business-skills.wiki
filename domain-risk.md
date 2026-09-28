@@ -28,4 +28,4 @@ python3 scripts/install.py --tool claude --domain risk --dry-run
 | `sox-walkthrough` | SOX walkthrough prep | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/risk/sox-walkthrough.md) |
 | `third-party-risk` | third-party risk note | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/risk/third-party-risk.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

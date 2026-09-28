@@ -17,4 +17,4 @@ python3 scripts/install.py --tool claude --domain insurance --dry-run
 | `coverage-question-brief` | coverage brief | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/insurance/coverage-question-brief.md) |
 | `loss-run-summary` | loss-run summary | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/insurance/loss-run-summary.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

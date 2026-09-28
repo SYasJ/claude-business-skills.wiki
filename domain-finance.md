@@ -36,4 +36,4 @@ python3 scripts/install.py --tool claude --domain finance --dry-run
 | `working-capital` | working-capital review | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/finance/working-capital.md) |
 | `zero-based-budget-review` | zero-based review of one cost pool | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/finance/zero-based-budget-review.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

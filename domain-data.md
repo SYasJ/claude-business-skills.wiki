@@ -36,4 +36,4 @@ python3 scripts/install.py --tool claude --domain data --dry-run
 | `survey-analysis` | survey analysis | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/data/survey-analysis.md) |
 | `warehouse-model` | model review | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/data/warehouse-model.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

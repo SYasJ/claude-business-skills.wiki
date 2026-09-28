@@ -16,4 +16,4 @@ python3 scripts/install.py --tool claude --domain transport --dry-run
 | `dispatch-plan` | dispatch plan | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/transport/dispatch-plan.md) |
 | `fleet-safety-review` | fleet safety review | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/transport/fleet-safety-review.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

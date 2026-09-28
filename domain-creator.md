@@ -56,4 +56,4 @@ python3 scripts/install.py --tool claude --domain creator --dry-run
 | `youtube-title-thumbnail` | title and thumbnail brief | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/creator/youtube-title-thumbnail.md) |
 | `youtube-video-outline` | video outline | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/creator/youtube-video-outline.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

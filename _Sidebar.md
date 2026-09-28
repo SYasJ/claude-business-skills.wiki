@@ -1,10 +1,10 @@
 **Practice Skills**
 
-[Home](Home.md)
-[Install](Install.md)
-[Format](Format.md)
-[Naming](Naming.md)
-[Examples](Examples.md)
-[Domains](Domains.md)
+[Home](Home)
+[Install](Install)
+[Format](Format)
+[Naming](Naming)
+[Examples](Examples)
+[Domains](Domains)
 
 Yasir Jilani

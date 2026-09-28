@@ -17,4 +17,4 @@ python3 scripts/install.py --tool claude --domain public-sector --dry-run
 | `public-meeting-minutes` | public minutes | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/public-sector/public-meeting-minutes.md) |
 | `records-request-triage` | records request triage | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/public-sector/records-request-triage.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).

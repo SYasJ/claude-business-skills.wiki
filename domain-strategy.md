@@ -35,4 +35,4 @@ python3 scripts/install.py --tool claude --domain strategy --dry-run
 | `strategic-plan-builder` | one-page strategic plan | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/strategy/strategic-plan-builder.md) |
 | `war-room-brief` | war-room brief | [example](https://github.com/SYasJ/claude-practice-skills/blob/main/examples/by-skill/strategy/war-room-brief.md) |
 
-Format for a new skill in this domain: [Format](Format.md).
+Format for a new skill in this domain: [Format](Format).
